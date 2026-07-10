@@ -6,85 +6,119 @@
     <title>Document</title>
 </head>
 <body>
-     <style>
-      body{
-            background-color: #f4f4f4;
-            font-family: Verdana, sans-serif;
-        }
-
-        .form-box{
-            width: 400px;
-            margin: 60px auto;
-            padding: 30px;
-            background-color: #0d8fc2;
-            border-radius: 15px;
-        }
-
-        h1{
-            text-align: center;
-            color: #f1c40f;
-        }
-
-        label{
-            color: #ffffff;
-            font-size: 18px;
-        }
-
-        input[type="text"],
-        input[type="email"],
-        input[type="password"]{
-            width: 100%;
-            padding: 12px;
-            margin-top: 5px;
-            margin-bottom: 15px;
-            border: 2px solid #c9aa31;
-            border-radius: 8px;
-            font-size: 16px;
-        }
-
-        input[type="submit"]{
-            width: 100%;
-            padding: 12px;
-            background-color: #c9aa31;
-            color: #48626d;;
-            font-size: 18px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-
-        input[type="submit"]:hover{
-            background-color: #a05c21;
-            color: white;
-        }
     </style>
 </head>
-
-<body>
-
-    <div class="form-box">
-
-        <h1>Sign Up Form</h1>
-
-        <form>
-
-            <label>Username</label><br>
-            <input type="text" placeholder="Enter Username">
-
-            <label>Email</label><br>
-            <input type="email" placeholder="Enter Email">
-
-            <label>Password</label><br>
-            <input type="password" placeholder="Enter Password">
-
-            <label>Confirm Password</label><br>
-            <input type="password" placeholder="Confirm Password">
-
-            <input type="submit" value="Sign Up">
-
-        </form>
-
-    </div>
-
+<body  style="background-color: rgb(235, 199, 152);">
+<div>
+    <center>
+        <h1>Student Registration Form</h1>
+  <form action="#" method="post" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <td class="label">Student name :</td>
+                <td><input type="text" name="fname" placeholder="Full name" style="width:150px"></td>
+            </tr>
+            
+            <tr>
+                <td class="label">Father's name :</td>
+                <td><input type="text" name="father" style="width:300px"></td>
+            </tr>
+            
+            <tr>
+                <td class="label">Date of birth :</td>
+                <td class="dob-group">
+                    <input type="text" name="day" placeholder="Day">
+                    <input type="text" name="month" placeholder="Month">
+                    <input type="text" name="year" placeholder="Year">
+                    </td>
+            </tr>
+            
+            <tr>
+                <td class="label">Mobile no. :</td>
+                <td class="mobile-group">
+                    <input type="text" value="+92" readonly>
+                    <span>-</span>
+                    <input type="text" name="mobile" placeholder="3XX-XXXXXXX">
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="label">Email id :</td>
+                <td><input type="email" name="email" style="width:300px"></td>
+            </tr>
+            
+            <tr>
+                <td class="label">Password :</td>
+                <td><input type="password" name="password" style="width:300px"></td>
+            </tr>
+             <tr>
+                <td class="label"> Confirm  Password :</td>
+                <td><input type="password" name=" Confirm password" style="width:300px"></td>
+            </tr>
+            
+            
+            <tr>
+                <td class="label">Gender :</td>
+                <td class="radio-group">
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="label">Colification:</td>
+                <td class="checkbox-group">
+                    <label><input type="checkbox" name="dept" value="MIDDLE">MIDDLE</label>
+                    <label><input type="checkbox" name="dept" value="MATRIC">MATRIC</label>
+                    <label><input type="checkbox" name="dept" value="INTER PASS">INTER PASS</label> 
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="label">Course :</td>
+                <td>
+                    <select name="course">
+                        <option>----------------Select Current Course's----------------</option>
+                        <option>Web Development</option>
+                        <option>Graphics Design</option>
+                        <option>Computer Operator</option>
+                        <option>English Language</option>
+                        <option>Online markiting</option>
+                    </select>
+                </td>
+            </tr>
+              <tr>
+                <td class="label">Student CNIC/B-From:</td>
+                <td><input type="file" name="photo" accept="image/*"></td>
+            </tr>
+            
+            <tr>
+                <td class="label">Matric Marksheet:</td>
+                <td><input type="file" name="photo" accept="image/*"></td>
+            </tr>
+             <tr>
+                <td class="label">XI|XII Year Marksheet:</td>
+                <td><input type="file" name="photo" accept="image/*"></td>
+            </tr>
+            
+            
+            
+            <tr>
+                <td class="label">City :</td>
+                <td><input type="text" name="city" style="width:400px"></td>
+            </tr>
+            <tr>
+                <td class="label">Full Adress :</td>
+                <td><input type="text" name="Full Adress " style="width:400px"></td>
+            </tr>
+        </table>
+        
+        <div class="btn-row">
+            <button type="submit" class="btn">Submit</button>
+            <button type="reset" class="btn" style="background:#888">Reset</button>
+        </div>
+    </form>
+</div>
+</center>
 </body>
 </html>
